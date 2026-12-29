@@ -1,0 +1,14 @@
+{
+  "name": "boardgame-harbor-birds",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview:build": "esbuild src/stage.mjs --platform=browser --format=iife --bundle --minify --outfile=stage.js",
+    "watch:build": "esbuild src/watch.mjs --platform=browser --format=iife --bundle --minify --outfile=watch.js",
+    "export": "node src/export.mjs",
+    "check": "node src/verify.mjs",
+    "build": "npm run preview:build && npm run watch:build && npm run export && npm run check"
+  },
+  "dependencies": {"three": "0.180.0"},
+  "devDependencies": {"esbuild": "0.25.12"}
+}

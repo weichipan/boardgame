@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>末班船失物招领处 · Boardgame 美术方向研究</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<nav aria-label="手册目录"><div class="page">
+<a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 44 26" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 12H42L34 21H10ZM12 12V5H30L34 12M19 5V1H24V5M1 24Q6 21 11 24T21 24T31 24T42 24"/></svg>BOARDGAME</a>
+<div class="fl"><a href="#style">方向</a><a href="#space">船舱</a><a href="#lens">机位试算</a><a href="#cast">角色</a><a href="#prototype">打样</a><a href="#research">18 款研究</a></div>
+</div></nav>
+<main id="top">
+<header class="page">
+<div class="top"><div><div class="eyebrow">ART DIRECTION &nbsp; / &nbsp; 多人联机桌游美术提案</div>
+<h1>末班船失物招领处</h1></div><div class="stamp">试制版　01<br>4 – 8 人同桌</div></div>
+<p class="sub">最后一位乘客下了船。被落下的零钱包、收音机和另外六件失物，围到灯下打一局。你刚把票推过去，隔壁那把挂锁“咔哒”一声，扭头看你。</p>
+<figure id="hero"><a href="full-table.png" target="_blank" rel="noopener"><img src="full-table.png" width="1672" height="941" alt="八件失物围坐在渡轮招领处的圆桌旁，有人争辩，有人发笑，中央只有黄铜铃和几张船票。"></a>
+<figcaption class="legend"><span><b>01</b>八人候场全景。前景只看背影就能分清贝壳和纸船，后排四张脸各有各的反应。</span><button class="switch" type="button" data-gray="hero" aria-pressed="false">切换灰度</button></figcaption></figure>
+<p class="note">以 4–8 人围桌、能互相交谈的场景为设计前提。游戏名、题材、牌局规则和引擎仍可调整。下文的米制尺寸、用时和制作预算供原型试验，插图为原创概念设计，尚未在引擎内实测。</p>
+</header>
+<section id="style" class="page chap compact">
+<div class="kicker">01 &nbsp; / &nbsp; 视觉判断</div>
+<h2>先认出朋友，再看清他动了什么</h2>
+<div class="grid3">
+<div><h3>人在说话，物件接戏</h3><p>《PEAK》主创谈到第一人称下的视线与口型，《R.E.P.O.》团队也用语音驱动角色。我们让嘴跟着声音动，让双扣、天线晚半拍停住。玩家已经说完了，收音机的天线还在抖。</p><p><a class="ref" href="https://www.gamedeveloper.com/business/peak-co-developer-aggro-crab-shares-lessons-in-friendslop">PEAK 制作分享 ↗</a>　<a class="ref" href="https://blog.photonengine.com/r-e-p-o-multiplayer-success-powered-by-photon/">语音访谈 ↗</a></p></div>
+<div><h3>把躲猫猫的办法倒过来用</h3><p>《超级变色龙》让姿势、涂色与环境光帮玩家藏起来。围桌时做相反的事。把窗框移出天线轮廓，壶把背后留一整块暗墙，亮手套划过素桌面。背景可以丰富，手和脸后面要安静。</p><p><a class="ref" href="https://www.unrealengine.com/developer-interviews/meccha-chameleon-how-two-devs-built-the-indie-smash-hit-of-the-summer?lang=en-US">MECCHA CHAMELEON 开发访谈 ↗</a></p></div>
+<div><h3>让一件道具串起几张脸</h3><p>《Stuck On Me》把题目放到人的额头，《BOMBANANA!》让大家的手指汇到同一块面板。这里用一张被推向铃边的船票，观众顺着手找人，接着看其他人信不信。</p><p><a class="ref" href="#research">对照两款游戏的画面 ↘</a></p></div>
+</div>
+<div class="bar"><h3>色彩与材质　|　旧客轮上的定格玩具</h3>
+<p>暗部用船舱蓝和工装靛，桌面用灰绿，最亮的米白给纸票与手套。黄铜只在按铃、扣头和转轴捕光。每件物品有一处经常被摸到的磨损，保留大片干净的脸。</p>
+<div class="swatches">
+<div class="swatch"><i style="--fill:#10272D"></i>夜舱<small>#10272D</small></div><div class="swatch"><i style="--fill:#263047"></i>工装<small>#263047</small></div><div class="swatch"><i style="--fill:#35625F"></i>桌面<small>#35625F</small></div><div class="swatch"><i style="--fill:#F4E2BF"></i>票纸<small>#F4E2BF</small></div><div class="swatch"><i style="--fill:#EDAB36"></i>口金包<small>#EDAB36</small></div><div class="swatch"><i style="--fill:#85B6A4"></i>保温壶<small>#85B6A4</small></div><div class="swatch"><i style="--fill:#DE5840"></i>收音机<small>#DE5840</small></div><div class="swatch"><i style="--fill:#9B91C8"></i>旅行锁<small>#9B91C8</small></div>
+</div></div>
+<p class="note">色板给出材质底色的起点。先按中性光看明暗，再加暖色顶灯和舷窗冷光。不要单靠红绿区分状态，形状、缺口和图标必须能单独传达同一条信息。</p>
+</section>
+<section id="space" class="night chap"><div class="page">
+<div class="kicker">02 &nbsp; / &nbsp; 场景规划</div><h2>八人满桌，四人收桌</h2>
+<p class="sub">四到八人共用一间舱室。按三档调整桌径和椅位，四人没有多余空座，八人仍有地方放手。舱壁和道具全程复用。</p>
+<figure id="room"><a href="room-8.png" target="_blank" rel="noopener"><img src="room-8.png" alt="八席船舱俯视概念图，中央圆桌，靠墙招领柜与舷窗。"></a><figcaption class="legend"><span><b>02</b><span id="room-caption">八席布景。吊灯在剖视图中隐藏，桌心保留低矮的按铃。</span></span><button type="button" class="switch" id="swap" aria-pressed="false">对照四人布局</button></figcaption></figure>
+<div class="grid3 strip">
+<div><h3><span class="id">A</span>手边　个人区</h3><p>每席留 38 × 22 cm 的操作面。自己看到票面，别人看到统一票背。光标悬停和选牌预览只留在本地，避免眼神和手的朝向泄露选择。</p></div>
+<div><h3><span class="id">B</span>桌心　公共区</h3><p>中心半径 30 cm 放一只直径 16 cm、高 9 cm 的铃，旁边留揭示位。票先落在手可及的区域，再滑进公共区。不要让八只手同时伸进铃里。</p></div>
+<div><h3><span class="id">C</span>舱壁　候场区</h3><p>试做 5.2 × 4.8 m 的舱室。入口、舷窗、招领柜和挂钟各占一面墙。等人时从柜里认领角色，开局后不再闪动。把门和窗放在席位之间。</p></div>
+</div>
+<div class="bar grid2">
+<div><h3>把舱室拆成可替换的部件</h3><p>一段护墙板直拼墙面，转角由压条收口。柜格和抽屉共用宽度，舷窗与门单独成件。桌面分成可换半径的圆盘、边圈、底座和按人数阵列的票槽。只放大桌面，木纹、钮钉、槽位和椅子保持原尺寸。</p></div>
+<div><h3>顶灯管桌面，舷窗管轮廓</h3><p>一盏宽而柔的暖主光照桌，加低强度中性补光照脸。窗外只做远港灯、雨线和船影。揭晓时桌边一段灯带亮起，手套移开后再给局部高光。视野不随船摇，提供关闭闪动与镜头移动的选项。</p></div>
+</div>
+</div></section>
+<section id="lens" class="chap page">
+<div class="kicker">03 &nbsp; / &nbsp; 机位试算</div>
+<h2>第八个人坐下，邻座去哪了？</h2>
+<p class="sub">先看默认八席，再切换四席。两种人数的桌沿到身体距离相同。多出来的邻座更靠画面两边，有些头即使完整进入画框，也会挡到后排。</p>
+<div id="framing"></div>
+<p class="note"><strong>八席的取舍</strong>　按图中初始设置，七位对手有五位的头部水平范围完整入框，左右两侧各有一组轮廓可能相叠。强行收下所有人需要约 126.6° 的水平视场角，边缘会明显拉宽。因此保留主动转头，用高机位承担全桌总览。选「看左邻」或「看右邻」时，镜头回到本人眼位，在八席布局中转动 67.5°。</p>
+<figure id="closeup" class="strip"><a href="table.png" target="_blank" rel="noopener"><img src="table.png" width="1672" height="941" alt="四人小桌的第一视角构图。左手捏着船票，对面零钱包指向桌上的票，保温壶斜眼，收音机举手。"></a>
+<figcaption class="legend"><span><b>03</b>四席近景构图练习。手牌在左下，铃与票在中间，三个反应在上方。概念图有意放大表情。</span><button class="switch" type="button" data-gray="closeup" aria-pressed="false">切换灰度</button></figcaption></figure>
+<div class="grid3 strip">
+<div><h3>交谈时看脸</h3><p>默认镜头对着桌心，水平 96°，镜头沿本席半径后移 43 cm，隐藏自己的头和椅背。八席允许左右快速看邻座，边缘用头像剪影和席号提示画外发言者。只响应主动输入，松开回正。</p></div>
+<div><h3>操作时看票</h3><p>按住查看键，视线下俯至约 35°，把手牌移到近处，维持座次方向。公开桌面可另设俯视总览，私牌绝不进入公共镜头。开局、换人、结算复用同一席号。</p></div>
+<div><h3>揭晓时看反应</h3><p>先留给桌面一次清楚的落票，再让当事人抬眉。八人同时说话时，标记不同席位，避免自动追拍。若近侧遮住后排，可试略高的社交机位和主动聚焦，分别验证眩晕与遮挡。</p></div>
+</div>
+<div class="details">四、五席用直径 1.56 m 的桌子，六席用 1.72 m，七、八席用 1.86 m。座心到桌沿均为 22 cm。八席相邻座心相隔约 88 cm，扣除 64 cm 头宽，静态尚余 24 cm。这个余量还要容纳侧倾、转头与头饰。</div>
+</section>
+<section id="cast" class="chap page">
+<div class="kicker">04 &nbsp; / &nbsp; 角色阵容</div>
+<h2>八件失物，共用一套工装和骨架</h2>
+<p class="sub">让人一眼能喊出“壶把那位”或“那个靴子”。正面靠眉眼，侧面靠突出件，背面靠轮廓和材质。工装、手套和票签把八个形状各异的角色连在一起。</p>
+<figure id="lineup">
+<a href="roster-a.png" target="_blank" rel="noopener"><img src="roster-a.png" alt="保温壶、口金包、收音机、旅行锁四件失物的全身造型。"></a>
+<a href="roster-b.png" target="_blank" rel="noopener"><img src="roster-b.png" alt="折纸船、贝壳镜、雨靴、照相机四件失物的全身造型。"></a>
+<figcaption class="legend"><span><b>04</b>看完正面，再只看每排上半截。换成灰度，能不能迅速叫出八个名字？</span><button type="button" class="switch" data-gray="lineup" aria-pressed="false">切换灰度</button></figcaption>
+</figure>
+<div class="grid4 strip">
+<div><h3><span class="id">01</span>保温壶</h3><p>高筒、旋盖和外侧大把手。怀疑时托腮侧看，壶盖向反方向拧一点。把手做通孔。</p></div>
+<div><h3><span class="id">02</span>口金包</h3><p>底宽顶窄，两粒圆扣。辩解时手按胸口，停住后双扣再磕一下。软皮变形，铜框保持刚性。</p></div>
+<div><h3><span class="id">03</span>收音机</h3><p>扁方盒、斜天线和侧旋钮。震惊时手掌张开，身体先停，天线随后回弹。喇叭孔用贴图。</p></div>
+<div><h3><span class="id">04</span>旅行锁</h3><p>U 形锁梁的空洞是识别点。平时双手背后，揭晓时锁梁弹起，眉毛只抬一点。</p></div>
+<div><h3><span class="id">05</span>折纸船</h3><p>中间高峰、两端翘角。悄悄话时一手掩嘴，船头跟着侧倾。加厚折边，避免侧面消失。</p></div>
+<div><h3><span class="id">06</span>贝壳镜</h3><p>扇形外轮廓、放射状沟槽。先慢眨眼，再叉腰。转轴只开一条缝，内侧用磨砂材质，避免映出私牌。</p></div>
+<div><h3><span class="id">07</span>雨靴</h3><p>单侧圆鞋头、后拉环和厚鞋底。大笑时向前折腰。向邻座转头要限幅，鞋尖优先避开手牌。</p></div>
+<div><h3><span class="id">08</span>照相机</h3><p>偏心镜头、单侧方形闪光灯。思考时镜筒伸出一格。用机械伸缩代替全屏闪光，镜片只留假高光。</p></div>
+</div>
+<div class="bar">
+<h2>先做一个能把票递出去的口金包</h2>
+<figure><a href="cast.png" target="_blank" rel="noopener"><img src="cast.png" alt="口金包正面、侧面和背面参考，下排为三种桌边反应。"></a>
+<figcaption class="legend"><span><b>05</b>上排参考体块和分件，下排参考手势。概念图的扣头、手指和缝线存在视角差异，实际建模统一按下方规格。</span></figcaption></figure>
+</div>
+<div class="lanes">
+<div><h3>身体与座高</h3><p>试作站高 89 cm，含双扣的头部高 48 cm、宽 64 cm、深 32 cm，约占全身 54%。坐下后单独抬高椅垫，桌面离地 66 cm，肩高 80 cm，下脸缘高 84 cm，扣顶高 132 cm。先统一八人的眼线和手部接触位置，再调头形。</p></div>
+<div><h3>四步建模</h3><p>先用球、盒和圆柱排出八人同桌的黑色剪影。再做一个完整工装身体，给手腕、票面和座位设对齐点。第三步把八件失物接到同一颈部位置，逐个检查正、侧、背和俯视。最后只精修在 720p 下仍看得见的接缝和磨损。</p></div>
+<div><h3>几何与布线</h3><p>从圆角梯形做左右皮片，加侧褶、金属框、铰链和两粒球扣。体积靠外轮廓，缝线和皮纹进法线贴图。肩肘和拇指根部多留变形环线，衣领藏住颈缝。锁梁、壶把和镜筒用实体，圆角宽度按远镜头下能否接到一线高光决定。</p></div>
+<div><h3>共用骨架</h3><p>固定骨盆、脊柱、头、双臂和手套的公共骨架。头壳单独挂接，表情用贴合表面的眼眉与嘴片。天线、双扣和旋钮各用独立转轴。手套统一四指，拇指负责夹票，食指负责指向，其余两指联动。做握票、张掌、指向、握拳四个基础手型。</p></div>
+<div><h3>伸手距离</h3><p>以座心为起点，肩向桌内偏 6 cm，再前倾 10 cm，落票点距座心 45 cm。肩到桌面有 14 cm 高差，直线需约 32.2 cm，38 cm 的肩到指尖长度还有弯肘余量。不前倾需约 41.4 cm，会够不到。各桌径都从自己的桌沿向内量 23 cm 放票，后半程让票滑过去。</p></div>
+<div><h3>脸与次级动作</h3><p>先做中性、眯眼、抬眉、惊讶四种表情，闭口、小开、大开三档嘴型。语音只带嘴型，明确指向才带动视线。选择私牌时不自动看牌。表演节奏试用 0.12 秒预备、0.18 秒动作、0.25 秒停顿、0.35 秒收回。双扣和天线最后才停。玩家随时可以打断动作。</p></div>
+<div><h3>材质与预算</h3><p>用工装布、涂漆或软皮、黄铜三类基础材质。先试每人 1.2 万至 2 万三角面、1 张共用 2K 服装图集和每头 1 张 1K 贴图。近景加手部圆角，远景简化接缝和旋钮。八人同时做手势时，先测帧时间、透明叠层与阴影开销，再决定是否加细节。</p></div>
+</div>
+<p class="note">《Gang Beasts》开发者讲过短腿与移动碰撞的关系。这里同样从接触动作推算结构。上述数据属于本项目试作值，不能据此推断参考游戏的骨骼或面数。 <a href="https://mcvuk.com/business-news/when-we-first-started-we-didnt-really-know-what-we-were-doing-how-gang-beasts-became-an-international-success/">制作访谈 ↗</a></p>
+</section>
+<section id="prototype" class="night chap"><div class="page">
+<div class="kicker">05 &nbsp; / &nbsp; 最小美术样片</div>
+<h2>一张船票，三秒钟，八个人看懂了吗？</h2>
+<p class="sub">先用“递票、质疑、揭晓”三拍验证视线与表演。这是一段美术试戏，玩法仍然开放。</p>
+<div class="grid3 strip">
+<div><h3><span class="id">0 – 1 s</span>递票</h3><p>口金包前倾，指尖按着票角，松手后票滑到铃旁。其他七位看到统一票背。看能否分清发起者和落点。</p></div>
+<div><h3><span class="id">1 – 2 s</span>质疑</h3><p>保温壶向口金包侧头，抬手，停住。只有明确选中的公开对象才出现指向。静音播放，看旁观者能否说出谁在怀疑谁。</p></div>
+<div><h3><span class="id">2 – 3 s</span>揭晓</h3><p>铃轻轻下沉，票翻面，收音机举手，天线晚半拍弹回。让旁人安静片刻，别让八个动作抢走同一张票的注意力。</p></div>
+</div>
+<div class="bar grid2">
+<div><h3>先搭什么</h3><p>先用一张可换直径的桌子、一套带手的上半身、八个不同轮廓的灰模头、一张票和一只铃。在 4、5、6、7、8 席分别录一遍。通过后再精做口金包、补齐七个头壳，最后才铺柜体、窗景和磨损。</p></div>
+<div><h3>什么算通过</h3><p>请五位没看过脚本的人各看一遍，目标至少四位说对谁递票、谁质疑、结果在哪。再测 1280 × 720、320 像素宽缩略图、灰度和静音。私牌可被他人看见、手穿桌、邻座无法主动查看，任一出现就先改镜头或动作。</p></div>
+</div>
+<p class="note">若最后采用走格子或站立探索，保留这套头壳、手势、席位标记与材质。走格子改用俯视棋子及底座图案，探索则要补做背影、移动节奏和远处地标。先确定玩家最常用的视角，再投入场景细节。</p>
+</div></section>
+<section id="research" class="chap page">
+<div class="kicker">06 &nbsp; / &nbsp; 参考索引</div>
+<h2>18 款游戏，33 张对照图</h2>
+<p class="sub">按围桌、空间交流、形体和棋盘视角分组。每一项把商店截图中能直接看到的内容和本项目的取舍分开。点图号可打开 Steam 原图，访谈链接用于核对制作依据。</p>
+<p class="note">“超级变色龙”取白色人形绘画躲猫猫的 MECCHA CHAMELEON。按名称及类型推定，gambling with friends 指 Gamble With Your Friends，boobanana 指 BOMBANANA!。材料包括官方商店说明、商店图库、开发者访谈和制作分享。部分截图为宣传构图，不能用来还原真实视场角。</p>
+<div class="filter" role="group" aria-label="按设计问题筛选"><button type="button" data-filter="-1" aria-pressed="true">全部 18</button><button type="button" data-filter="0" aria-pressed="false">围桌交流</button><button type="button" data-filter="1" aria-pressed="false">空间与语音</button><button type="button" data-filter="2" aria-pressed="false">形体与伪装</button><button type="button" data-filter="3" aria-pressed="false">俯视与棋盘</button></div>
+<div class="fields"><span>游戏及资料</span><span>从画面中看到什么</span><span>怎么用在这张桌上</span></div>
+<article data-group="0" class="entry"><div><h4>01 &nbsp;Stuck On Me</h4><div class="src"><a href="https://store.steampowered.com/app/5589670/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/a5b43fd6046ce8e5a8a464cc5b256aaae517ab4b/ss_a5b43fd6046ce8e5a8a464cc5b256aaae517ab4b.1920x1080.jpg?t=1798376336" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/86e07f8891e250198dd5e202f094b46faebd62da/ss_86e07f8891e250198dd5e202f094b46faebd62da.1920x1080.jpg?t=1798376336" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>自己的白色图卡排在前景，对手额头是第二块读牌区。猜对时脸占满画面，猜错时亮处只剩棉絮。</p><p>把自己的牌放低，让公共动作靠近视线中心。结算沿用角色自身材质，零钱包失态时弹开双扣。</p></article>
+<article data-group="0" class="entry"><div><h4>02 &nbsp;Liar’s Bar · 骗子酒馆</h4><div class="src"><a href="https://store.steampowered.com/app/3097560/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097560/c60c40ba98123b4cbc6fb02184eb23bdefdaecf1/ss_c60c40ba98123b4cbc6fb02184eb23bdefdaecf1.1920x1080.jpg?t=1798116827" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097560/499a9f989e779b6096123d9c6966611bb0983193/ss_499a9f989e779b6096123d9c6966611bb0983193.1920x1080.jpg?t=1798116827" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>左下和右下是自己的手牌，桌心是公共牌，对座的脸居中。两边对手的头会被画框切掉。</p><p>手牌留在单侧。侧座说话时允许玩家主动转头，禁止系统连续抢镜。</p></article>
+<article data-group="0" class="entry"><div><h4>03 &nbsp;BOMBANANA!</h4><div class="src"><a href="https://store.steampowered.com/app/4656000/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/429d033410531fc2ec6ba0cd24956868beaff095/ss_429d033410531fc2ec6ba0cd24956868beaff095.1920x1080.jpg?t=1797889975" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/e476a3ed312794922d58c9553130922acc7f393d/ss_e476a3ed312794922d58c9553130922acc7f393d.1920x1080.jpg?t=1797889975" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>同一类猴子靠眼罩、耳机、封嘴胶带呈现分工。亮手套指向深色面板，箱盖竖起就成了仪表。</p><p>用随身物件表达公开分工。强调指尖和落点，隐藏身份绝不改变外形、嘴型或待机频率。</p></article>
+<article data-group="0" class="entry"><div><h4>04 &nbsp;Buckshot Roulette · 恶魔轮盘</h4><div class="src"><a href="https://store.steampowered.com/app/2835570/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/ss_3644e6813bba9e87add09ad5e7b150bb9283a850.1920x1080.jpg?t=1797423320" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/ss_c9c2df013e1c2d1b97f2c5cce57c22c24efd5178.1920x1080.jpg?t=1797423320" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>中央机械盘与外侧的个人格分区清楚。暗部几乎吞没躯干，亮手和面孔更突出。</p><p>借用桌沿浅槽划分归属，保留面部补光。避免满屏噪点和遮挡表情的深黑阴影。</p></article>
+<article data-group="0" class="entry"><div><h4>05 &nbsp;Keep Talking and Nobody Explodes</h4><div class="src"><a href="https://store.steampowered.com/app/341800/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/ss_55f22f9996c327c281d241ed09d43c74337d7e30.1920x1080.jpg?t=1797889593" target="_blank" rel="noopener noreferrer">图一 ↗</a></div></div><p>正对镜头的面板分成轮廓和图形各异的模块，隔空交谈时可以直接描述形状。</p><p>票面用易喊出的锚、浪和灯塔，图案轮廓差异先于文字和色差。</p></article>
+<article data-group="1" class="entry"><div><h4>06 &nbsp;PEAK</h4><div class="src"><a href="https://store.steampowered.com/app/3527290/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/9c500124c060f162f111afa679bf5d3a32b3fb40/ss_9c500124c060f162f111afa679bf5d3a32b3fb40.1920x1080.jpg?t=1797261619" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/bac7b90dffb456afecc4517a3e1d69362b95d15b/ss_bac7b90dffb456afecc4517a3e1d69362b95d15b.1920x1080.jpg?t=1797261619" target="_blank" rel="noopener noreferrer">图二 ↗</a><a href="https://www.gamedeveloper.com/business/peak-co-developer-aggro-crab-shares-lessons-in-friendslop" target="_blank" rel="noopener noreferrer">访谈 ↗</a></div></div><p>第一视角两手从画面下缘伸入，绳索把视线带向同伴的脸。远景用逐层变淡的山衬托彩色背影。</p><p>同伴和目标尽量在同一个视线方向。桌游里让袖口、指尖和船票形成连续的指向。</p></article>
+<article data-group="1" class="entry"><div><h4>07 &nbsp;Gamble With Your Friends · 朋友，梭哈吧</h4><div class="src"><a href="https://store.steampowered.com/app/3892270/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3892270/46a2a2c1593b57eb3b8948a68be504e8d91d3912/ss_46a2a2c1593b57eb3b8948a68be504e8d91d3912.1920x1080.jpg?t=1797262261" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3892270/e3514d1723232a988324d08834e8784e6ad355c2/ss_e3514d1723232a988324d08834e8784e6ad355c2.1920x1080.jpg?t=1797262261" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>狭窄车厢把眼睛和手推到身边。进入大厅后，几个人又围到同一台机器前。</p><p>等人时让玩家围观同一个取件格。高饱和花纹留在边角，移出长期读牌区。</p></article>
+<article data-group="1" class="entry"><div><h4>08 &nbsp;R.E.P.O.</h4><div class="src"><a href="https://store.steampowered.com/app/3241660/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/ss_cd332c2299810a65c6aee61c04750197a919692a.1920x1080.jpg?t=1796910897" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/ss_e4dc1bc0ada8fb7cb164b3ac37be82f51aae5627.1920x1080.jpg?t=1796910897" target="_blank" rel="noopener noreferrer">图二 ↗</a><a href="https://blog.photonengine.com/r-e-p-o-multiplayer-success-powered-by-photon/" target="_blank" rel="noopener noreferrer">访谈 ↗</a></div></div><p>同伴挤在亮处时眼球和大物件都清楚，移入暗处后，身体的颜色不再可靠。</p><p>语音只驱动短促口型。静音玩家可以点头、举手、指物，保留同等的表达机会。</p></article>
+<article data-group="1" class="entry"><div><h4>09 &nbsp;Content Warning · 前方高能</h4><div class="src"><a href="https://store.steampowered.com/app/2881650/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/ss_86404e1606ca67a485e20c71cddd3cffdc511c71.1920x1080.jpg?t=1785137321" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/ss_0639604a881c0a0c9e02960b61d108c1f643809d.1920x1080.jpg?t=1785137321" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>相近的深色轮廓配亮面屏，人物缩进手持取景框后，大表情比服装纹理更容易留下来。</p><p>把测试画面缩到 320 像素宽，优先保留嘴的开合、转头和双手姿势。</p></article>
+<article data-group="1" class="entry"><div><h4>10 &nbsp;LOCKDOWN Protocol</h4><div class="src"><a href="https://store.steampowered.com/app/2780980/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780980/c42060dcd5b2fb9f29373101dbc7a4b8a3a6314d/ss_c42060dcd5b2fb9f29373101dbc7a4b8a3a6314d.1920x1080.jpg?t=1780159963" target="_blank" rel="noopener noreferrer">图一 ↗</a></div></div><p>长廊用颜色与吊牌图标重复标记房间，同款制服靠成片颜色辨识。</p><p>桌沿席位纹样与胸牌配对。即使队友离座，也能找回他的东西。</p></article>
+<article data-group="2" class="entry"><div><h4>11 &nbsp;MECCHA CHAMELEON · 超级变色龙</h4><div class="src"><a href="https://store.steampowered.com/app/4704690/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/6c0a47cc2fba1b160901d1553637a764198bdc98/ss_6c0a47cc2fba1b160901d1553637a764198bdc98.1920x1080.jpg?t=1789464996" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/0383a711ed93bf8edd848df4b63b331fc44f3ad5/ss_0383a711ed93bf8edd848df4b63b331fc44f3ad5.1920x1080.jpg?t=1789464996" target="_blank" rel="noopener noreferrer">图二 ↗</a><a href="https://www.unrealengine.com/developer-interviews/meccha-chameleon-how-two-devs-built-the-indie-smash-hit-of-the-summer?lang=en-US" target="_blank" rel="noopener noreferrer">访谈 ↗</a></div></div><p>画框内的人形顺着画中楼梯上色。农场里先看见白色身体，再看到草垛和墙面怎样给它提供藏身条件。</p><p>把伪装逻辑反过来。眼睛和手经过的背景少纹理，壶把的负形里别塞进窗框。</p></article>
+<article data-group="2" class="entry"><div><h4>12 &nbsp;Party Animals · 猛兽派对</h4><div class="src"><a href="https://store.steampowered.com/app/1260320/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/ss_891c1dcba1db3badb5b26db81716ed664f7ebb86.1920x1080.jpg?t=1798001339" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/ss_18fa4ea184c84befeef65bc4518aa26f4084c6c0.1920x1080.jpg?t=1798001339" target="_blank" rel="noopener noreferrer">图二 ↗</a><a href="https://www.xkb.com.cn/articleDetail/70964" target="_blank" rel="noopener noreferrer">访谈 ↗</a></div></div><p>牛角、长耳和垂耳从圆头边缘伸出。角色倒挂时，几笔折成的眼睛依然能表达用力。</p><p>共用身体，把双扣、把手和天线放到头外轮廓。受惊时优先扭出清晰剪影。</p></article>
+<article data-group="2" class="entry"><div><h4>13 &nbsp;Gang Beasts</h4><div class="src"><a href="https://store.steampowered.com/app/285900/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285900/ss_c43fe05124ca430efa50929b242cd72add692106.1920x1080.jpg?t=1780410654" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285900/ss_0476d6b0403313cb4fa727fd99146762eb80f611.1920x1080.jpg?t=1780410654" target="_blank" rel="noopener noreferrer">图二 ↗</a><a href="https://mcvuk.com/business-news/when-we-first-started-we-didnt-really-know-what-we-were-doing-how-gang-beasts-became-an-international-success/" target="_blank" rel="noopener noreferrer">访谈 ↗</a></div></div><p>吊箱边缘的弯臂、悬腿和抓点，比角色脸上的细节更容易看清。</p><p>先测试手到桌沿、指尖到票面的距离，再锁定袖长。倾身时让肘关节朝桌外。</p></article>
+<article data-group="2" class="entry"><div><h4>14 &nbsp;Human Fall Flat · 人类一败涂地</h4><div class="src"><a href="https://store.steampowered.com/app/477160/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/0d1bd829d870d64e987fb473f495b34b79260f64/ss_0d1bd829d870d64e987fb473f495b34b79260f64.1920x1080.jpg?t=1796319927" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/8adad97c24e9a81c075e9fc8e98ac4ff342547f4/ss_8adad97c24e9a81c075e9fc8e98ac4ff342547f4.1920x1080.jpg?t=1796319927" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>头部近乎空白，朝向门洞的双手和悬空身体仍然说明他想抓住什么。</p><p>先看去掉五官的灰模。单靠肩线与手腕也应分清递给、收回和拒绝。</p></article>
+<article data-group="3" class="entry"><div><h4>15 &nbsp;Pummel Party</h4><div class="src"><a href="https://store.steampowered.com/app/880940/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880940/ss_b51e213e314bdbd953d190b18b119c679ba64922.1920x1080.jpg?t=1725311353" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/880940/ss_83167567344d0bf0cdbb8005f1d87271f0bfa7b6.1920x1080.jpg?t=1725311353" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>图板把路线压成一串相连的节点，切到小游戏后，远处的角色由鲜明色带延续身份。</p><p>若加入小游戏，跨镜头保留同一处色块和图形。缩小时删掉织纹和扣眼。</p></article>
+<article data-group="3" class="entry"><div><h4>16 &nbsp;Demeo</h4><div class="src"><a href="https://store.steampowered.com/app/1484280/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1484280/ss_64821f8e26de4463c600747b45c2c9539ff23df1.1920x1080.jpg?t=1790086064" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1484280/ss_de66121294dceed90335ff0be1d27555fcb03795.1920x1080.jpg?t=1790086064" target="_blank" rel="noopener noreferrer">图二 ↗</a></div></div><p>俯视时脸只剩几个像素，棋子底座、格边亮线和底部手牌共同标出当前选择。</p><p>若做棋盘，用专门的棋子模型。保留头顶识别物和底座图标，放弃等比微缩。</p></article>
+<article data-group="3" class="entry"><div><h4>17 &nbsp;Tabletop Simulator</h4><div class="src"><a href="https://store.steampowered.com/app/286160/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/ss_203970c1dd0b8985f9f5c59767517bb7144fb6e9.1920x1080.jpg?t=1798089698" target="_blank" rel="noopener noreferrer">图一 ↗</a></div></div><p>同一张桌上既能排出整齐的牌列，也能堆出占满视线的多米诺骨牌。物理高度会改变可见范围。</p><p>只让无关胜负的小物自由滚动，提交后的票据吸附到槽位，别让杂物压住它。</p></article>
+<article data-group="3" class="entry"><div><h4>18 &nbsp;Overcooked · 胡闹厨房</h4><div class="src"><a href="https://store.steampowered.com/app/448510/?l=schinese" target="_blank" rel="noopener noreferrer">商店 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/ss_2a35c15c78f06dd4f23dab8a1e1917a835d0062d.1920x1080.jpg?t=1797850423" target="_blank" rel="noopener noreferrer">图一 ↗</a><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/ss_9d46372cef71acf4e85306c82c8005491f27b714.1920x1080.jpg?t=1797850423" target="_blank" rel="noopener noreferrer">图二 ↗</a><a href="https://www.katom.com/learning-center/cooperative-cooking-overcooked.html" target="_blank" rel="noopener noreferrer">访谈 ↗</a></div></div><p>番茄接近厨师头宽。两辆车并排时，砧板与锅灶分属不同的操作面。</p><p>把最需要传递的物件放大。先做出有来有回的递票动作，再决定外围要多少家具。</p></article>
+<p class="note">进一步阅读　<a href="https://www.gamedeveloper.com/design/game-design-deep-dive-building-truly-cooperative-play-in-i-overcooked-i-">《Overcooked》如何靠柜台与移动工位促成交接</a>。手册只链接原作画面，项目内的船舱和失物均为本次概念设计。</p>
+</section>
+</main>
+<footer><div class="page"><span>BOARDGAME　/　美术方向研究　·　01</span><a href="#top">回到封面 ↑</a></div></footer>
+<script src="framing.js"></script>
+<script>
+for(const btn of document.querySelectorAll('[data-gray]')) {
+ btn.addEventListener('click',()=>{
+    const gray=document.getElementById(btn.dataset.gray).classList.toggle('gray');
+    btn.setAttribute('aria-pressed',String(gray));
+    btn.textContent=gray?'恢复彩色':'切换灰度';
+ });
+}
+const swap=document.getElementById('swap');
+swap.onclick=()=>{
+ const four=swap.getAttribute('aria-pressed')==='false';
+ const name=four?'room.png':'room-8.png';
+ const img=document.querySelector('#room img');
+ img.src=name;
+ img.alt=(four?'四':'八')+'席船舱布景概念图';
+ document.querySelector('#room a').href=name;
+ document.getElementById('room-caption').textContent=four?'四席布景。缩小桌面，移走空椅，保留周围的舱室。':'八席布景。吊灯在剖视图中隐藏，桌心保留低矮的按铃。';
+ swap.setAttribute('aria-pressed',String(four));
+ swap.textContent=four?'返回八人布局':'对照四人布局';
+};
+for(const btn of document.querySelectorAll('[data-filter]')) btn.onclick=()=>{
+ for(const opt of document.querySelectorAll('[data-filter]')) opt.setAttribute('aria-pressed',String(opt===btn));
+ for(const row of document.querySelectorAll('[data-group]')) row.hidden=btn.dataset.filter!=='-1' && row.dataset.group!==btn.dataset.filter;
+};
+</script>
+</body>
+</html>

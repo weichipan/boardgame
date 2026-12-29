@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>八份口供 · 码头值班室</title>
+ <link rel="stylesheet" href="watch.css">
+</head>
+<body>
+ <canvas id="harbor" tabindex="0" aria-label="八人圆桌，5 号大扇的视角。拖动或按方向键转头，Q 看左邻，E 看右邻，空格回正。"></canvas>
+ <header>
+  <div id="place">
+   <a class="pane" href="index.html" title="回到角色室" aria-label="回到角色室"><svg viewBox="0 0 24 24"><path d="m11 5-7 7 7 7M4 12h16"/></svg></a>
+   <div><h1>码头值班室</h1><p>八人圆桌<span> / </span>05 大扇</p></div>
+  </div>
+  <nav aria-label="第一人称镜头">
+   <div class="pane lenses"><button id="wide" aria-pressed="true" title="正常视野 (滚轮)">常规</button><button id="near" aria-pressed="false" title="近看 (滚轮)">近看</button></div>
+   <div class="pane tools">
+    <button id="left" title="看左邻 (Q)" aria-label="看左邻 6 号锯齿"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <button id="home" title="回正 (空格)" aria-label="回正"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.5"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg></button>
+    <button id="right" title="看右邻 (E)" aria-label="看右邻 4 号卷毛"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    <button id="card" title="看夜班证 (C)" aria-pressed="false" aria-label="看夜班证"><svg viewBox="0 0 24 24"><g transform="rotate(12 12 12)"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 8h6M9 12h6m-6 4h3"/></g></svg></button>
+    <button id="screen" title="全屏 (F)" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M4 15v5h5"/></svg></button>
+    <button id="hide" title="隐藏界面 (H)，双击画面恢复" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+   </div>
+  </nav>
+ </header>
+ <output class="pane" id="hint" aria-live="polite">拖动转头 <span>·</span> Q / E 看邻座 <span>·</span> 空格回正</output>
+ <section id="fallback" hidden><p>这里需要支持 WebGL 2 的浏览器。你可以先看<a href="first-person.png">八人桌实景截图</a>。</p></section>
+ <script src="watch.js"></script>
+</body>
+</html>

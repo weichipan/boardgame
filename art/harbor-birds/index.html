@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八份口供 · 水鸟角色试模</title>
+<link rel="stylesheet" href="stage.css">
+</head>
+<body>
+<header>
+ <div class="mast">
+  <h1><svg viewBox="0 0 60 46" width="48" aria-hidden="true"><path d="M7 4h23l-4 22L0 44zm30 0h23l-4 22-26 18z" fill="currentColor"/></svg>八份口供</h1>
+  <p>码头夜班组　/　阵营推理角色试模</p>
+ </div>
+ <nav aria-label="查看方式">
+  <button data-mode="all">全员</button><button data-mode="actor">单人</button><button data-mode="table">围桌</button>
+  <a href="watch.html">第一人称 ↗</a>
+ </nav>
+</header>
+<main>
+ <div class="toolbar">
+   <div class="hint" id="hint"></div>
+   <div class="controls" role="group" aria-label="材质">
+    <button data-paint="paint" aria-pressed="true">原色</button><button data-paint="gray">灰度</button><button data-paint="shadow">剪影</button><button data-paint="wire">线框</button>
+   </div>
+ </div>
+ <div id="workspace">
+   <div id="stage">
+    <canvas id="frame" aria-label="实时三维角色，拖动旋转，也可使用左右方向键" tabindex="0"></canvas>
+    <div id="grid"></div>
+   </div>
+   <aside id="inspect" hidden>
+    <div id="paging"><button id="prev" title="上一个" aria-label="上一个角色">←</button><span id="num"></span><button id="next" title="下一个" aria-label="下一个角色">→</button></div>
+    <h2 id="name"></h2>
+    <p id="species"></p>
+    <dl><div><dt>三角面</dt><dd id="tri"></dd></div><div><dt>材质</dt><dd>6 种纯色</dd></div><div><dt>动画</dt><dd>4 段</dd></div></dl>
+    <div class="controls" id="views" role="group" aria-label="查看角度"><button data-yaw="0">正面</button><button data-yaw="90">侧面</button><button data-yaw="180">背面</button><button data-yaw="32">斜侧</button></div>
+    <a id="download" download>下载此角色 .GLB　↓</a>
+   </aside>
+ </div>
+ <div class="actions">
+  <div id="count" class="controls" role="group" aria-label="围桌人数" hidden><span>人数</span><button>4</button><button>5</button><button>6</button><button>7</button><button>8</button></div>
+  <div class="controls" id="moves" role="group" aria-label="表演">
+    <button id="portrait">合影</button><button data-gesture="Rest">静止</button><button data-gesture="Speak">发言</button><button data-gesture="Doubt">怀疑</button><button data-gesture="Point">指认</button><button data-gesture="Deny">否认</button>
+  </div>
+  <label id="pick" hidden>指认谁　<select id="target"></select></label>
+  <button id="hold">暂停动作</button><button id="reset">还原视角</button>
+ </div>
+ <div class="notes">
+  <div><b>01　用剪影点名</b>同一身短雨披，八种羽冠。胸前记号呼应羽形，两颊的双引号让侧脸也像在说话。</div>
+  <div><b>02　眼睛先动，长嘴跟上</b>目光、歪头和抬翅由玩家自己控制。每只鸟都能做同样的动作，谁都能装得很无辜。</div>
+  <div><b>03　阵营单独发放</b>羽色和标记只代表玩家。私下看身份、查验或选票时，公共模型保持原样。</div>
+ </div>
+ <footer><a href="README.md">建模说明 ↗</a><span>BOARDGAME　/　CHARACTERS　02</span><a href="THREE-LICENSE.txt">Three.js</a></footer>
+</main>
+<script>
+if(document.createElement('canvas').getContext('webgl2')){
+ const app=document.createElement('script');
+ app.src='stage.js';
+ document.body.appendChild(app);
+}else{
+ document.querySelectorAll('nav,.toolbar,.actions,#workspace').forEach(el=>el.hidden=true);
+ document.querySelector('main').insertAdjacentHTML('afterbegin','<p>此窗口未启用 WebGL 2。以下是角色合影，可用支持 WebGL 2 的浏览器打开本页旋转模型。</p><img width="100%" src="lineup.png" alt="八只码头水鸟"><a href="models/">GLB 模型目录 ↗</a>');
+}
+</script>
+</body>
+</html>
