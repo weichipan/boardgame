@@ -1,0 +1,18 @@
+# Local environment and Steam development files
+.env
+.env.*
+!.env.example
+steam_appid.txt
+
+# Editors and operating systems
+.vs/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local logs and temporary files
+*.log
+*.tmp
