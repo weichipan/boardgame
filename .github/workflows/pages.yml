@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - README.md
+      - scripts/build_pages.py
       - docs/gameplay-v1.2.html
       - output/pdf/playtest-1.2.pdf
       - .github/workflows/pages.yml
@@ -29,12 +31,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Assemble the standalone page and printable cards
+      - name: Build the walkthrough with the rules from README
         run: |
-          mkdir _site
-          cp output/pdf/playtest-1.2.pdf _site/
-          sed 's|href="../output/pdf/|href="|g' docs/gameplay-v1.2.html > _site/index.html
-          grep -q 'href="playtest-1.2.pdf"' _site/index.html
+          python3 -m venv "$RUNNER_TEMP/renderer"
+          source "$RUNNER_TEMP/renderer/bin/activate"
+          python -m pip install --only-binary=:all: markdown-it-py==3.0.0 mdurl==0.1.2
+          python scripts/build_pages.py
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
