@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八份口供 · 枪口下的挂号信　v1.2 试玩卡</title>
+<style>
+@page{size:A4 portrait;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0c3c44;--gold:#c77718;--coal:#122c35;--pale:#ffedc8;--mist:#e3f1ed}
+body{color:var(--ink);font-family:"Microsoft YaHei","Noto Sans SC",sans-serif;background:#d5dddc}
+.page{width:210mm;height:296.85mm;margin:10mm auto;background:#fff;position:relative;padding:16.5mm 10.5mm;break-after:page;box-shadow:0 2mm 8mm #0b2c373b}
+.page:last-child{break-after:auto}
+.deck{display:grid;grid-template-columns:repeat(3,63mm);grid-template-rows:repeat(3,88mm);position:relative}
+.pagehead,.pagefoot{position:absolute;left:10.5mm;right:10.5mm;display:flex;align-items:center;justify-content:space-between;font-size:8pt;letter-spacing:.2mm}
+.pagehead{top:7.6mm}.pagefoot{bottom:7.9mm;color:#42585a}
+.pagehead b{font-size:10.5pt;letter-spacing:.7mm}.pagehead i{font-family:Consolas,monospace;letter-spacing:1px;font-size:10pt;font-style:normal;font-weight:700}
+article{width:63mm;height:88mm;padding:4mm 4.7mm;position:relative;--c:var(--ink);--bg:var(--mist)}
+article.R{--c:#8e460e;--bg:#fff0d1}article.S,article.K{--c:#96351f;--bg:#fce8e0}
+article:before{position:absolute;content:"";inset:1.65mm;border:.32mm solid var(--c);border-radius:2mm;pointer-events:none}
+.head,.foot{display:flex;justify-content:space-between;align-items:center}
+.head{height:10.4mm}
+h2{font-family:"Noto Serif SC","STSong","Microsoft YaHei",serif;letter-spacing:.8mm;font-size:17pt;color:var(--ink);font-weight:900}
+.kind{color:#fff;background:var(--c);padding:1mm 1.9mm;font-weight:bold;letter-spacing:.45mm;font-size:8pt;line-height:1.2;transform:rotate(-3deg);border-radius:.6mm}
+.art{display:block;height:25mm;width:100%;margin:1mm auto 1.4mm}
+.art path,.art rect,.art circle{vector-effect:non-scaling-stroke}
+.when{display:flex;justify-content:center;align-items:center;background:var(--bg);color:var(--c);height:6.4mm;font-size:9pt;font-weight:700;letter-spacing:.18mm}
+.copy{position:relative;font-size:10.3pt;line-height:1.51;color:var(--coal);margin-top:1.85mm;line-break:strict;overflow-wrap:anywhere}
+.copy b{font-weight:800;color:var(--c)}
+.foot{position:absolute;bottom:3.8mm;left:4.7mm;right:4.7mm;border-top:.25mm solid var(--c);padding-top:1.1mm;font-size:7.35pt;color:var(--c);line-height:1.2;letter-spacing:.13mm}
+.foot b{font:700 8pt Consolas,monospace;letter-spacing:.45mm}
+.K h2{font-size:15pt;letter-spacing:.15mm}
+.K .copy{font-size:9.05pt;line-height:1.40;margin-top:1.5mm}
+.K p{margin-bottom:1.15mm}
+.K p b{margin-right:1.5mm}
+.S .copy{font-size:9.4pt;line-height:1.43}
+.S .art{height:20mm;margin-top:0}
+.cut{position:absolute;inset:-2.5mm;width:194mm;height:269mm;pointer-events:none}
+@media print{body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}.page{margin:0;box-shadow:none}}
+</style>
+</head>
+<body>
+<main></main>
+<script>
+// 功能牌依次填写名称、张数、类别、触发时点、效果。增减张数时也要更新分页。
+const cards=[
+['探听',3,'A','自己的行动前','私看一人全部手牌。若对方有两张且你没持信，可用本次主行动<b>盘查</b>，令其自选一张明弃。'],
+['透光镜',3,'A','自己的行动前','私看信封里当前的<b>备用地址</b>，看完原样封好。可以口述，不得亮给别人。'],
+['对暗号',2,'A','自己的行动前','你和另一人私下互看<b>阵营颜色</b>。双方都要遮住职务。'],
+['改址',2,'A','自己的行动前 · 每程限一次','将主址与备址<b>对调</b>。亮出新的主址，把原来的主址封入信中。'],
+['缴枪',2,'A','自己的行动前','指定一把已经瞄准的枪，让持枪人<b>收枪</b>。未用的子弹保留。'],
+['护送',3,'R','支援者已付出夺信费用时','你可以为持信人<b>拦下这次夺信</b>。支援者已经弃掉的牌不退还。'],
+['挡板',3,'R','有人开枪时','替任意目标<b>挡下这一枪</b>。枪手仍消耗子弹。同一枪只能用一张挡板或顶包。'],
+['顶包',2,'R','他人开枪时','你<b>替原目标中弹</b>。枪手、原目标和本程已中弹的人不能打出此牌。顶包后不能再挡。'],
+['抄送',2,'R','他人用主行动查证时','私看对方这次<b>查到的同一栏</b>。不能另选一栏，也不能把内容亮给别人。'],
+['抢先',2,'R','开火阶段开始 · 每程限一次','把自己的枪提到<b>首位</b>结算。未举枪或已排第一时不能使用。'],
+['换班',1,'S','仅首程 · 未持信人用一次行动','公开押上自己。送达后与<b>实际收件人</b>互换整张身份牌，公开信息跟牌走。信和手牌不换。若收件人是你，换班作废。首程结束移走此牌。'],
+['一程怎么走',1,'K','传信与胜负',[
+['写址','持信人选普通或正式。明主址、暗备址，须为不同的他人。可出一张主动牌。'],
+['行动','其余人顺时针各一次。可先出一张主动牌，再查证一栏、补牌、举枪、夺信或首程换班。'],
+['送信','主址中弹改投备址。首程普通，第二程可正式，第三程必须正式。'],
+['胜负','正式交信时，同色的交信人和队员配对，持信方赢。否则对方赢。']]],
+['枪响以后',1,'K','举枪与反应',[
+['举枪','每人一发。用一次行动瞄准他人，亮自己未公开的一栏。全亮仍可举枪。'],
+['开火','先处理抢先，再从最后举枪者倒序结算。收枪留弹，开火耗弹。每枪限一张挡板或顶包。'],
+['命中','枪手选目标一栏亮出。中弹者收枪留弹，本程不能再出牌或中弹。无人淘汰。'],
+['改投','仅主址中弹才改投。备址中弹也能接信。']]]
+];
+// 卡面为内嵌矢量线稿。调整图案不需要联网或加载其他文件。
+const p=d=>'<path d="'+d+'"/>', circ=(x,y,r,f='none')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+f+'"/>',
+ g=(content,transform='',attrs='')=>'<g transform="'+transform+'" '+attrs+'>'+content+'</g>',
+ gold=x=>g(x,'','fill="#efac44"'), light=x=>g(x,'','fill="#fff"'), dark=x=>g(x,'','fill="#0c3c44"');
+const letter=light(p('M-32-20H32V20H-32Z'))+p('M-32-19 0 4 32-19 M-32 19-8-2 M32 19 8-2')+circ(0,4,6,'#efac44')+p('M-2 6 2 2');
+const bird=dark(p('M-25 18-28 5-26-13-16-22 1-24 14-20 21-10 23 10 17 17-7 23Z M-14-20-23-36-7-29-6-38 7-25 5-21Z'))+light(p('M1-11H22L20-1Q7 4 3-2Z'))+circ(13,-6,2,'#0c3c44')+gold(p('M6 5 17-1 39 8 24 14 10 12Z'))+p('M9 7 37 8')+g(p('M-16 0-18 6M-11 0-13 6'),'','stroke="#fff"');
+const flare=g(p('M-13-17-18-24 M-4-20-5-29 M5-18 11-25'),'','stroke="#bc7217"');
+const gun=light(p('M-31-11H25V4H-15L-20 24-34 20-28 0-31-2Z'))+dark(p('M19-14H25V7H19Z'))+gold(p('M-27 4H-18L-23 19-30 17Z'))+p('M-17 12H-9Q-3 12-3 4 M-12 5-10 8 M-23-7-25-3 M-17-7-19-3 M-11-7-13-3 M-2-11V-15H5V-11');
+const id=light(p('M-17-24H17V24H-17Z'))+gold(p('M-17-24H17V-14H-17Z'))+circ(0,-19,1.6,'#0c3c44')+p('M-8 6 0-6 8 6Z M-9 13H9M-6 18H6');
+const glyphs=[
+ g(bird,'translate(75 51) scale(-1 1)')+g(p('M0-8Q9 0 0 8M6-13Q19 0 6 13M13-17Q30 0 13 17'),'translate(102 44)','stroke="#bd7011"')+g(id,'translate(135 44) rotate(17)'),
+ g(letter,'translate(84 42) rotate(-13)')+g(circ(0,0,20,'#e4f1ee')+circ(0,0,16,'#fff')+p('M-11 0Q0-13 11 0Q0 14-11 0Z M13 16 18 21')+circ(0,0,4,'#efac44')+gold(p('M14 22 21 15 39 29 31 38Z')),'translate(109 36)'),
+ g(bird,'translate(57 51) scale(.85 .85)')+g(bird,'translate(143 51) scale(-.85 .85)')+g(flare,'translate(103 39)')+g(p('M92 46H109 M93 55H102'),'','stroke="#bd7011"'),
+ g(letter,'translate(63 50) scale(.8) rotate(-12)')+g(letter,'translate(137 36) scale(.8) rotate(12)')+p('M55 22Q75 3 105 16L96 6M105 16 91 19 M146 64Q123 83 95 71L105 80M95 71 109 68'),
+ g(gun,'translate(99 39) scale(1.26) rotate(-10)')+g(p('M63 8 141 75'),'','stroke="white" stroke-width="8"')+g(p('M63 8 141 75'),'','stroke="#bd7011" stroke-width="4.3"'),
+ light(p('M98 39V9L125 36Z M94 14V37H70Z'))+gold(p('M42 41 146 40 132 63H62Z'))+light(p('M55 41 67 28H80V41Z'))+p('M66 47H132 M91 63V72M50 73Q56 65 64 73T78 73T92 73T106 73T120 73T134 73T148 73')+g(letter,'translate(139 32) scale(.63) rotate(14)'),
+ g(p('M32 27H69M23 37H73M42 47H69'),'','stroke="#bd7011"')+gold(p('M60 30H77Q100 37 77 44H60Z'))+p('M65 31V43 M83 18 92 25 90 12 M88 57 94 51 92 63')+light(p('M130 7Q143 18 162 19V37Q162 62 130 77Q98 62 98 37V19Q116 19 130 7Z'))+gold(p('M130 16Q139 23 154 25V37Q154 56 130 68Q106 56 106 37V25Q120 23 130 16Z'))+p('M119 41 126 49 142 31'),
+ g(bird,'translate(72 45) scale(-.68 .68)')+g(bird,'translate(117 51) scale(-1.04 1.04)')+g(p('M148 27Q173 40 151 57L161 56M151 57 154 47'),'','stroke="#bd7011"')+g(flare,'translate(51 37) rotate(-46)'),
+ g(id,'translate(74 41) rotate(-13)')+g(id,'translate(128 44) rotate(13)')+g(p('M73 43Q100 16 127 43Q100 69 73 43Z'),'','fill="#fff"')+circ(100,43,9,'#efac44')+circ(100,43,3,'#0c3c44'),
+ g(p('M34 32H68M20 42H68M44 52H68'),'','stroke="#bd7011"')+circ(104,44,30,'#fff')+circ(104,44,24,'#ffefd1')+p('M104 17V8 M96 7H112 M123 20 128 14 M104 26V45L118 37 M104 63V66 M122 45H125 M83 45H86')+circ(104,45,3,'#0c3c44')+gold(p('M146 14 130 44H144L137 70 168 34H153L162 14Z')),
+ g(id,'translate(64 48) rotate(-15)')+g(id,'translate(134 36) rotate(15)')+p('M74 15Q92 1 113 13L101 5 M113 13 100 18 M126 69Q110 83 88 71L98 80 M88 71 101 68')
+];
+function drawing(i){
+ return '<svg class="art" viewBox="0 0 200 84" aria-hidden="true" fill="none" stroke="#0c3c44" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round">'+
+ g('<ellipse cx="100" cy="43" rx="58" ry="30" fill="var(--bg)" stroke="none"/>'+p('M8 24H28M17 19V29 M170 54H191M182 48V60 M10 65H48 M21 70H43 M156 17H190 M164 12H179'),'','stroke="#9eaba8" stroke-width=".85"')+glyphs[i]+'</svg>';
+}
+function card(i){
+ const [name,n,type,when,effect]=cards[i],quick=type==='K';
+ const text=quick?effect.map(([k,v])=>'<p><b>'+k+'</b>'+v+'</p>').join(''):effect;
+ const category={A:'主动',R:'反应',S:'公共',K:'速查'}[type];
+ const foot={A:'每次至多一张 · 不耗行动',R:'触发时可用 · 不耗行动',S:'公共牌 · 不洗入牌堆',K:'枪口下的挂号信 · v1.2'}[type];
+ return '<article class="'+type+'"><div class="head"><h2>'+name+'</h2><span class="kind">'+category+'</span></div>'+
+ (quick?'':drawing(i))+'<div class="when">'+when+'</div><div class="copy">'+text+'</div><div class="foot"><span>'+foot+'</span><b>'+
+ (quick?'0'+(i-10)+'/02':type==='S'?'01/01':type+' '+('0'+(i%5+1)))+'</b></div></article>';
+}
+const deck=cards.flatMap((c,i)=>Array(c[1]).fill(i));
+const cuts='<svg class="cut" viewBox="0 0 194 269" aria-hidden="true" stroke="#8d9a9e" stroke-width=".12" fill="none">'+p('M0 2.5H194M0 90.5H194M0 178.5H194M0 266.5H194M2.5 0V269M65.5 0V269M128.5 0V269M191.5 0V269')+'</svg>';
+for(let j=0;j<3;j++){
+ document.querySelector('main').insertAdjacentHTML('beforeend','<section class="page"><div class="pagehead"><b>八份口供　 /　枪口下的挂号信</b><i>V1.2　 PLAYTEST　 0'+(j+1)+' / 03</i></div><div class="deck">'+deck.slice(j*9,j*9+9).map(card).join('')+cuts+'</div><div class="pagefoot"><span>A4 单面 · 实际大小 100% · 沿灰线裁切 · 每张 63 × 88 mm</span><span>仅洗入 24 张功能牌　/　换班及速查牌另放</span></div></section>');
+}
+</script>
+</body></html>
