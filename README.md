@@ -4,13 +4,11 @@
 
 ## v1.2 讨论稿 · 枪口下的挂号信
 
-**[阅读完整规则](docs/gameplay-v1.2.md)** · [六人互动推演](docs/gameplay-v1.2.html) · [打印试玩牌组（3 页 A4）](output/pdf/playtest-1.2.pdf)
+**[在线体验六人互动推演](https://weichipan.github.io/boardgame/)** · [阅读完整规则](docs/gameplay-v1.2.md) · [打印试玩牌组（3 页 A4）](output/pdf/playtest-1.2.pdf)
 
 信封上写着 2 号的名字，里面还藏着 4 号的名字。只要 2 号中弹，信就会改送 4 号。5 号和 6 号都没拿到信，却能用一枪、一张【挡板】和一次【顶包】让胜负接连翻转。
 
-**打开推演**　点击上方「六人互动推演」，在 GitHub 文件页点 **Download raw file**，用浏览器打开下载的 HTML。页面内含完整规则。先打开「挡板」，再打开「顶包」，看看信最终送给了谁。
-
-若要在推演页内直接打开打印牌组，请[下载整个仓库 ZIP](https://github.com/weichipan/boardgame/archive/refs/heads/main.zip)，解压后打开 `docs/gameplay-v1.2.html`。
+打开推演后，先让 6 号出【挡板】，再让 5 号【顶包】，看看信最终送给了谁。向下滚动可读完整规则。离线时也可以用浏览器打开仓库中的 [HTML 文件](docs/gameplay-v1.2.html)。
 
 本版基于 JOJO-yoga 的 v1.1，加入公开主址、秘密备址和逆序开火，换班仅限第一程。互动页演示一段六人残局，完整规则尚待真人试玩。以下各版独立保留，便于对照。
 

@@ -6,7 +6,7 @@
 >
 > 「因为我看过信封里的第二个名字。你要是真想赢，就让我开这一枪。」
 
-[六人残局推演](gameplay-v1.2.html) · [打印功能牌](../output/pdf/playtest-1.2.pdf) · [上一版 · JOJO-yoga 的 v1.1](https://github.com/weichipan/boardgame/blob/main/v1.1_README.md)
+[在线体验六人残局推演](https://weichipan.github.io/boardgame/) · [打印功能牌](../output/pdf/playtest-1.2.pdf) · [上一版 · JOJO-yoga 的 v1.1](https://github.com/weichipan/boardgame/blob/main/v1.1_README.md)
 
 这版保留红蓝阵营、交信人和队员、代盖、夺信与终局配对。开局互不相认。**没有组队投票、任务成败或累计比分，最后一封信实际交给了谁，直接决定胜负。** 规则尚未经过真人平衡测试，仓库中的三维预览仍是美术原型。
 
