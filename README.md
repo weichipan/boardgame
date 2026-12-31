@@ -1,12 +1,12 @@
 # 八份口供 v1.2 · 枪口下的挂号信
 
+**[开始平面试玩](https://weichipan.github.io/boardgame/play/)**　·　[六人残局推演](https://weichipan.github.io/boardgame/)　·　[打印牌组](output/pdf/playtest-1.2.pdf)　·　[角色与场景](#角色与场景原型)　·　[仓库导览](https://github.com/weichipan/boardgame/blob/main/docs/README.md)
+
 **规则讨论稿**　4–8 人｜红蓝阵营｜一封信｜2–3 程｜无需主持人｜无人出局
 
-**[开始平面试玩（4–8 人）](https://weichipan.github.io/boardgame/play/)**　·　[六人残局推演](https://weichipan.github.io/boardgame/)　·　[打印牌组（3 页 A4）](output/pdf/playtest-1.2.pdf)　·　[角色与场景](#角色与场景原型)
-
-第一次玩，点「自动推演」看一局，再从「完整记录」里挑一步「重选」。想自己找队友，可以切换到「只玩 1 号」，其余座位交给电脑。平面版是单机试玩，进度保存在当前浏览器。
-
 > 信封上写着 2 号的名字，里面还藏着 4 号的名字。只要 2 号中弹，信就会改送 4 号。你这一枪，到底是在拦对手，还是在帮他送信？
+
+第一次试玩，点「自动推演」看一局，再从「完整记录」里挑一步「重选」。想自己找队友，可以切换到「只玩 1 号」，其余座位交给电脑。平面版是单机试玩，进度保存在当前浏览器。
 
 [开局准备](#开局准备) · [每程流程](#每程流程) · [争议裁决](#争议裁决) · [首程换班](#首程换班) · [功能牌一览](#功能牌一览) · [六人残局](#六人残局) · [试玩记录](#试玩记录)
 
@@ -176,16 +176,10 @@
 
 ![从 5 号大扇的座位望向码头值班室的圆桌](art/harbor-birds/first-person.png)
 
-3D 原型目前用于体验视角和角色动作。[查看座次、按键与建模说明](art/harbor-birds/README.md) · [八个带动画的 GLB 模型](art/harbor-birds/models/) · [早期美术研究](docs/art-direction/index.html)
+3D 原型目前用于体验视角和角色动作。[座次、按键与建模说明](art/harbor-birds/README.md) · [八个带动画的 GLB 模型](art/harbor-birds/models/)
 
-离线体验时，解压仓库后用浏览器打开[平面试玩](simulator/index.html)或[六人残局](docs/gameplay-v1.2.html)。[码头值班室](art/harbor-birds/watch.html)和[角色试模](art/harbor-birds/index.html)需要 WebGL 2。
+## 项目资料
 
-<details>
-<summary>历史版本与设计笔记</summary>
-
-- **v1.1**　[JOJO-yoga《谁来盖这一戳？》](v1.1_README.md)
-- **v0.1**　[《谁动了这封信？》](docs/gameplay.md) · [主持人记录表](docs/host-sheet.md) · [设计笔记](docs/design-notes.md)
-
-</details>
+[仓库导览与离线运行](docs/README.md) · [平面试玩源码](simulator/) · [规则测试](tests/simulator.test.js) · [历史版本与设计笔记](docs/README.md#历史版本与设计笔记)
 
 Copyright (c) 2026 weichipan. All rights reserved.
