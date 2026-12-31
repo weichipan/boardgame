@@ -1,4 +1,4 @@
-"""Build the Pages site from the interactive table and the rulebook in README."""
+"""Publish the simulator at /play/ and keep the original walkthrough at the site root."""
 
 from pathlib import Path
 from shutil import copyfile
@@ -29,6 +29,10 @@ start = page.index('<article id="rules">') + len('<article id="rules">')
 end = page.index("</article>", start)
 page = page[:start] + article + page[end:]
 page = page.replace('href="../output/pdf/', 'href="')
-site.mkdir(exist_ok=True)
+page = page.replace('href="../simulator/index.html"', 'href="https://weichipan.github.io/boardgame/play/"')
+play = site / "play"
+play.mkdir(parents=True, exist_ok=True)
+for asset in ("index.html", "table.css", "engine.js", "bot.js", "app.js"):
+    copyfile(root / "simulator" / asset, play / asset)
 copyfile(deck, site / deck.name)
 (site / "index.html").write_text(page, encoding="utf-8")

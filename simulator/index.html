@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八份口供 · 平面试玩桌</title>
+<meta name="description" content="4–8 人单机阵营推理桌游。亲自操作一席或全桌，打出功能牌、夺信和开枪。随时暂停电脑推演，回到关键一步重选。">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="table.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+<defs>
+<g id="bird"><path d="M-19-10L-26-29L-6-21L5-33L11-20L22-19L14-5" fill="#ffc563"/><path d="M-30-8L-17-20L12-20L29-9L26 12L12 22H-12L-29 10Z" fill="#0c2530"/><path d="M-21-6H-3L-6 3H-15ZM3-6H21L15 3H6Z" fill="#fff5d2"/><path d="M-15 9L0 1L15 9L0 15Z" fill="#ffb333"/><circle cx="-9" cy="-2" r="3" fill="#0c2530"/><circle cx="9" cy="-2" r="3" fill="#0c2530"/></g>
+<g id="letter">
+  <path fill="#efbc78" d="M1 3h78v49H1z"/>
+  <path fill="#ffe8b1" d="M1 1h78v47H1z"/>
+  <path d="M1 47l30-23h18l30 23" stroke="#d39f59" fill="#f8d993" stroke-width="1.4"/>
+  <path d="M1 1l35 26q4 3 8 0L79 1" stroke="#b77f47" fill="#fff2cb" stroke-width="1.6"/>
+  <circle cx="40" cy="28" r="9" fill="#a03724"/><circle cx="40" cy="26" r="8" fill="#c84e33"/><circle cx="40" cy="26" r="5.5" fill="none" stroke="#f48a58"/>
+</g>
+<marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8L2 4Z" fill="#ffcc72"/></marker>
+<marker id="aim" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8L2 4Z" fill="#ffefdc"/></marker>
+</defs>
+</svg>
+<div id="app" class="wrap">
+<header>
+  <div class="brand"><i></i><h1>八份口供</h1><span>平面试玩 · v1.2</span></div>
+  <nav id="tools"></nav>
+</header>
+<main>
+  <div class="status" id="status"></div>
+  <div class="workspace">
+    <section class="left" aria-label="桌面和对局记录">
+      <div class="felt" id="table"></div>
+      <div class="controls" id="controls"></div>
+      <div class="log" id="log"></div>
+    </section>
+    <section class="right" aria-label="当前玩家操作" id="action" aria-live="polite"></section>
+  </div>
+</main>
+<footer><span>单机推演 · 进度保存在本机</span><span id="serial"></span></footer>
+</div>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<script src="engine.js"></script>
+<script src="bot.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

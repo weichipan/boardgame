@@ -1,4 +1,4 @@
-name: Publish the interactive walkthrough
+name: Test and publish the simulator and walkthrough
 
 on:
   push:
@@ -6,6 +6,8 @@ on:
     paths:
       - README.md
       - scripts/build_pages.py
+      - 'simulator/**'
+      - tests/simulator.test.js
       - docs/gameplay-v1.2.html
       - output/pdf/playtest-1.2.pdf
       - .github/workflows/pages.yml
@@ -31,7 +33,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Build the walkthrough with the rules from README
+      - name: Check simulator scripts and game rules
+        run: |
+          node --check simulator/app.js
+          node --test tests/simulator.test.js
+      - name: Build both game pages and the rulebook
         run: |
           python3 -m venv "$RUNNER_TEMP/renderer"
           source "$RUNNER_TEMP/renderer/bin/activate"

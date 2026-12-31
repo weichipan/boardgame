@@ -2,11 +2,11 @@
 
 **规则讨论稿**　4–8 人｜红蓝阵营｜一封信｜2–3 程｜无需主持人｜无人出局
 
-**[在线体验六人互动推演](https://weichipan.github.io/boardgame/)**　·　[打印试玩牌组（3 页 A4）](output/pdf/playtest-1.2.pdf)　·　[角色与场景原型](#角色与场景原型)
+**[开始平面试玩（4–8 人）](https://weichipan.github.io/boardgame/play/)**　·　[六人残局推演](https://weichipan.github.io/boardgame/)　·　[打印牌组（3 页 A4）](output/pdf/playtest-1.2.pdf)　·　[角色与场景](#角色与场景原型)
+
+第一次玩，点「自动推演」看一局，再从「完整记录」里挑一步「重选」。想自己找队友，可以切换到「只玩 1 号」，其余座位交给电脑。平面版是单机试玩，进度保存在当前浏览器。
 
 > 信封上写着 2 号的名字，里面还藏着 4 号的名字。只要 2 号中弹，信就会改送 4 号。你这一枪，到底是在拦对手，还是在帮他送信？
-
-初次体验可以先让 6 号出【挡板】，再让 5 号【顶包】，看同一封信怎样让胜负翻转两次。
 
 [开局准备](#开局准备) · [每程流程](#每程流程) · [争议裁决](#争议裁决) · [首程换班](#首程换班) · [功能牌一览](#功能牌一览) · [六人残局](#六人残局) · [试玩记录](#试玩记录)
 
@@ -176,19 +176,9 @@
 
 ![从 5 号大扇的座位望向码头值班室的圆桌](art/harbor-birds/first-person.png)
 
-八把椅子围着圆桌等距摆放，每两席相隔 45°。第一人称固定在 5 号「大扇」的座位上，正对 1 号。想观察身旁的两位玩家，需要转头。
+3D 原型目前用于体验视角和角色动作。[查看座次、按键与建模说明](art/harbor-birds/README.md) · [八个带动画的 GLB 模型](art/harbor-birds/models/) · [早期美术研究](docs/art-direction/index.html)
 
-[俯视座次](art/harbor-birds/round-table.png) · [向左看 6 号](art/harbor-birds/first-person-left.png) · [向右看 4 号](art/harbor-birds/first-person-right.png) · [近看对座](art/harbor-birds/first-person-near.png)
-
-下载并解压仓库，用浏览器直接打开以下文件。3D 预览需要 WebGL 2，目前可体验视角和角色动作，尚未接入完整对局、联机、语音或 Steam。
-
-| 本地入口 | 可以体验的内容 |
-| --- | --- |
-| [六人残局推演](docs/gameplay-v1.2.html) | 离线切换开枪、挡板和顶包，核对收件人与获胜方。完整规则见本页。 |
-| [码头值班室](art/harbor-birds/watch.html) | 八人第一人称。拖动转头，按 Q / E 看邻座，空格回正。点击水鸟、夜班证或桌铃可预览互动。 |
-| [角色试模](art/harbor-birds/index.html) | 查看八只水鸟、单独旋转模型、试动作，或对比 4–8 人的围桌布局。 |
-
-[角色与场景说明](art/harbor-birds/README.md) · [八个带动画的 GLB 模型](art/harbor-birds/models/) · [早期美术研究](docs/art-direction/index.html)
+离线体验时，解压仓库后用浏览器打开[平面试玩](simulator/index.html)或[六人残局](docs/gameplay-v1.2.html)。[码头值班室](art/harbor-birds/watch.html)和[角色试模](art/harbor-birds/index.html)需要 WebGL 2。
 
 <details>
 <summary>历史版本与设计笔记</summary>
