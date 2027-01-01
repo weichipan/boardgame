@@ -1,6 +1,6 @@
 # 八份口供 v1.2 · 枪口下的挂号信
 
-**[开始平面试玩](https://weichipan.github.io/boardgame/play/)**　·　[六人残局推演](https://weichipan.github.io/boardgame/)　·　[打印牌组](output/pdf/playtest-1.2.pdf)　·　[角色与场景](#角色与场景原型)　·　[仓库导览](https://github.com/weichipan/boardgame/blob/main/docs/README.md)
+**[开始平面试玩](https://weichipan.github.io/boardgame/play/)**　·　[六人残局推演](https://weichipan.github.io/boardgame/)　·　[打印牌组](output/pdf/playtest-1.2.pdf)　·　[角色与场景](#角色与场景原型)　·　[Steam 上架清单](https://github.com/weichipan/boardgame/blob/main/docs/steam-release-checklist.md)　·　[仓库导览](https://github.com/weichipan/boardgame/blob/main/docs/README.md)
 
 **规则讨论稿**　4–8 人｜红蓝阵营｜一封信｜2–3 程｜无需主持人｜无人出局
 

@@ -8,6 +8,7 @@
 
 | 想做什么 | 从这里开始 |
 | --- | --- |
+| 准备上架 Steam | [发行待办清单](steam-release-checklist.md) · 含商店素材规格、联机送审和发售安排 |
 | 调整身份、牌效和胜负判定 | [规则引擎](../simulator/engine.js) · [功能牌一览](../README.md#功能牌一览) |
 | 调整电脑玩家的选择 | [电脑代走策略](../simulator/bot.js) |
 | 修改平面试玩桌 | [页面](../simulator/index.html) · [交互](../simulator/app.js) · [样式](../simulator/table.css) |
